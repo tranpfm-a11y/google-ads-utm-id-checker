@@ -1,0 +1,3 @@
+MISMATCH | campaign 42 | utm_id=41
+REVIEW | campaign 45 | unresolved utm_id
+MISMATCH 1 | REVIEW 1 | PASS 2 | SKIP 1
