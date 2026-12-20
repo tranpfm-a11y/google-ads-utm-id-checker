@@ -2,6 +2,8 @@
 
 **[Nam Tran](https://nam-tran.de/google-ads-audit/) · Version 1.0.0 · MIT**
 
+Nam Tran can help you audit campaign tracking in Google Ads.
+
 A copied campaign can keep the original campaign’s `utm_id` even when its landing
 page works. If your team uses the Google Ads campaign ID as `utm_id`, run this
 free, read-only script after copying a campaign to catch that mistake.
